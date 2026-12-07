@@ -1,5 +1,7 @@
 # DHS API Integrity Audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943382.svg)](https://doi.org/10.5281/zenodo.24943382)
+
 **We checked all 20,995,078 values the DHS Program publishes through its STATcompiler API (4,487 indicators × 377 surveys) and found 11 confirmed root causes of error, verified against the surveys' own final reports.**
 
 📊 **Report:** https://frostbyrne.github.io/dhs-api-audit/
