@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DHS API Integrity Audit — errors in the DHS Program STATcompiler API</title>
+<meta name="description" content="A reproducible integrity audit of all 9.5 million records in the WHO Global Health Observatory API, and of WHO data republished by the World Bank, UN SDG database and Our World in Data. 12 confirmed root causes, with machine-readable corrections.">
+<style>
+.viz-root{color-scheme:light;--surface-1:#fcfcfb;--surface-2:#f3f2ef;--border:#e2e1dc;--text-primary:#0b0b0b;--text-secondary:#52514e;--text-muted:#77766f;--good:#0ca30c;--warning:#fab219;--serious:#ec835a;--critical:#d03b3b;--link:#1c5cab}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#1a1a19;--surface-2:#242422;--border:#383835;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#9a998f;--link:#86b6ef}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#1a1a19;--surface-2:#242422;--border:#383835;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#9a998f;--link:#86b6ef}
+*{box-sizing:border-box}body{margin:0}
+.viz-root{background:var(--surface-1);color:var(--text-primary);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+main{max-width:1000px;margin:0 auto;padding:32px 20px 80px}
+a{color:var(--link)}h1{font-size:2rem;line-height:1.2;margin:.2em 0 .4em}
+h2{font-size:1.35rem;margin:2.2em 0 .6em;padding-top:.6em;border-top:1px solid var(--border)}
+h3{font-size:1.05rem;margin:0 0 .3em}
+.lede{font-size:1.12rem;color:var(--text-secondary)}
+.kicker{color:var(--text-muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:24px 0}
+.tile{background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.tile .n{font-size:1.9rem;font-weight:650;line-height:1.1}.tile .l{color:var(--text-secondary);font-size:.9rem}
+.card{border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:12px 0;background:var(--surface-2)}
+.card p{margin:.35em 0}.meta{color:var(--text-muted);font-size:.85rem}
+.sev{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:600;margin-right:6px}
+.sev i{width:10px;height:10px;border-radius:50%;display:inline-block}
+table{border-collapse:collapse;width:100%;font-size:.88rem;margin:.6em 0}
+th,td{padding:6px 8px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th{color:var(--text-secondary);font-weight:600}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+code{font-size:.85em;background:var(--surface-2);padding:1px 4px;border-radius:4px}
+pre{background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:12px;overflow:auto;font-size:.82rem}
+.small{font-size:.85rem}.muted{color:var(--text-muted)}
+</style>
+</head>
+<body><div class="viz-root"><main>
+<div class="kicker">Open data audit · DHS Program STATcompiler API · December 2026</div>
+<h1>We checked all 21 million values in the DHS Program's indicator API</h1>
+<p class="lede">The <a href="https://dhsprogram.com">Demographic and Health Surveys</a> are the backbone of health statistics for low- and middle-income countries. STATcompiler and its public API serve the survey results that feed SDG, child-nutrition (JME), immunization and fertility estimates. We ran a <b>pre-registered</b> set of consistency checks over <b>20,995,078 published values</b> (4,487 indicators × 377 surveys × background characteristics). We then <b>hand-verified a random sample against the surveys' own final reports</b>, with 30 report tables compared. We found <b>11 confirmed root causes</b>. Examples: subgroup rows built from part of the sample, response rates of 100% computed on the wrong base, indicator IDs that carry two different indicators, and percentages above 100%.</p>
+<div class="tiles">
+<div class="tile"><div class="n">20,995,078</div><div class="l">published values checked (377 surveys)</div></div>
+<div class="tile"><div class="n">11</div><div class="l">confirmed root causes, verified against DHS final reports</div></div>
+<div class="tile"><div class="n">49</div><div class="l">surveys whose urban/rural rows cover only part of the sample</div></div>
+<div class="tile"><div class="n">1,669</div><div class="l">survey × indicator pairs where one ID carries two different indicators</div></div>
+</div>
+<h2>Confirmed problems</h2>
+<p class="small muted">Each card is one root cause. Every sampled cell was re-fetched live on 2026-12-07 and was unchanged. "Report" cites the DHS final report table that shows the correct value. Severity: <b>HIGH</b> = wrong published values; <b>MEDIUM</b> = wrong denominators or metadata (the values may be right, but pooling or re-weighting goes wrong).</p>
+<div id="cards"></div>
+<h2>How we did it</h2>
+<ol>
+<li><b>Snapshot</b> of every indicator × survey via the DHS API (<code>breakdown=national</code> + <code>background</code>). The row count matched the API's RecordCount for every request.</li>
+<li><b>Pre-registered checks</b> (<a href="https://github.com/Frostbyrne/dhs-api-audit/blob/main/CHECKS.md">CHECKS.md</a>, written before fetching): interval and domain checks; subgroup denominators sum to the total; the total lies within its subgroups; weighted-mean identity; percent distributions sum to 100; nesting and complements; jumps between surveys.</li>
+<li><b>Live re-check</b> of sampled cells (370/370 unchanged).</li>
+<li><b>Independent verification</b> of a seeded random sample (393 flags), including <b>30 comparisons with the surveys' final report tables</b>. Precision per check is below. Several checks turned out to be dominated by documented DHS conventions; we name those families so nobody mistakes them for errors.</li>
+</ol>
+<table><thead><tr><th>Check</th><th>Class</th><th class="num">Flags</th><th class="num">Sampled</th><th class="num">Precision</th></tr></thead><tbody id="prec"></tbody></table>
+<h3>Not errors (documented DHS conventions our checks caught)</h3>
+<ul class="small">
+<li>HIV-testing coverage subgroups span the full male age range while the Total is 15–49 (≈4,700 flags).</li>
+<li>Age-restricted totals (women 25–49 or 20–49) shown alongside 15–19 and 20–24 rows (≈1,970).</li>
+<li>Count-type indicators whose DenominatorWeighted field is not a denominator (5,240).</li>
+<li>Ever-married samples with all-women factors, and characteristics that exist only for interviewed respondents.</li>
+<li>Unpublished "Missing" categories in percent distributions; PK2006 wealth index available only for a subsample.</li>
+<li>Identical duplicate cells (e.g. Nairobi as both province and county). These are benign but double-count if summed.</li>
+</ul>
+<h2>Limitations</h2>
+<ul>
+<li>We audit the API that STATcompiler is built on. The final reports remain the authoritative tables; several of these errors are API construction problems, not survey problems.</li>
+<li>Root-cause extents are counted with rules derived from the hand checks; about 540 flags fit no rule and are left unresolved.</li>
+<li>"Not previously reported" means our searches found nothing. The DHS user forum blocks automated reading, so a manual search is still advisable.</li>
+</ul>
+<h2>Reproduce</h2>
+<pre>git clone https://github.com/Frostbyrne/dhs-api-audit && cd dhs-api-audit
+python3 -m venv .venv && .venv/bin/pip install pandas pyarrow requests
+.venv/bin/python fetch/fetch_dhs.py          # snapshot (or download the release asset)
+.venv/bin/python checks/run_checks.py         # checks</pre>
+<p class="small muted">Code MIT; outputs CC-BY-4.0. DHS data © ICF / The DHS Program. Independent audit, not affiliated with ICF, USAID or the DHS Program. Rebuttals are welcome as issues.</p>
+</main></div>
+<script>
+const C=[{"sev": "HIGH", "title": "Urban/rural rows built from part of the sample (older surveys)", "what": "In 49 surveys, residence subgroup denominators cover only part of the national sample, mostly in child nutrition, maternal anthropometry and breastfeeding. Tanzania 1992 adult women's short stature: urban/rural N 256/698 vs total 5,238. Ghana 1993: the missing 374 children are exactly the three northern regions. Vietnam 1997 'ever breastfed': urban 0.0, rural 0.0, total 98.6 (report: 94.3/98.3).", "extent": "895 flags \u00b7 49 surveys \u00b7 report: VN1997 FR104 Table 9.1; GH1993 FR59 Table 9.5; TZ1996 FR83 Table 9.1", "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CN_BRFI_C_EVR&surveyIds=VN1997DHS&breakdown=background&f=html"}, {"sev": "HIGH", "title": "Men's response rates of 100% computed on the wrong base", "what": "Men's interview response rates by residence are 100/100 in 33 surveys whose total is below 99. Maldives 2016 shows 100/100 against a total of 68.5; the final report gives 51.1/72.7. The subgroup rows divide by men interviewed instead of men eligible.", "extent": "33 surveys \u00b7 SV_RESI \u00b7 report: MV2016 FR349 Table 1.1; PG2017 FR364 Table 1.1", "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=SV_RESI_M_INT&surveyIds=MV2016DHS&breakdown=background&f=html"}, {"sev": "HIGH", "title": "One indicator ID carries two different indicators", "what": "Catalogue IDs such as RH_ANCS_* (antenatal care content 'of women with ANC' vs 'of all women'), CH_DIFP_C_FAL, WS_HNDW_* and CN_FDBF_C_UNW are reused for two definitions, both marked preferred. The same cell then has two values: Colombia 2010 blood pressure measured is 99.5 and 96.5. The API documentation says each indicator 'will always have a unique ID'.", "extent": "1,669 survey \u00d7 indicator pairs \u00b7 215 surveys \u00b7 \u2248129k cells under more than one DataId", "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=RH_ANCS_W_BLP&surveyIds=CO2010DHS&breakdown=background&f=html"}, {"sev": "HIGH", "title": "Ever-married samples: some subgroup rows not adjusted to all women", "what": "Pakistan 1991 teens pregnant with first child, by education: 14.5/11.3/13.6 (report: 5.0/2.1/2.1). Nepal 2001 teen childbearing by wealth: 46\u201359% against a total of 21.4 (report: every subgroup 8\u201341%).", "extent": "up to 266 flags \u00b7 38 surveys \u00b7 report: PK1991 FR29 Table 4.13; NP2001 FR132 Table 4.10", "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_PRG&surveyIds=PK1991DHS&breakdown=background&f=html"}, {"sev": "HIGH", "title": "Numerator from a sub-population divided by everyone", "what": "Kenya 2014 smoking in the home: daily 5.8 / never 40.5. The question was asked only in full-questionnaire households; the report gives 12.1 / 85.0. Peru 2012 living arrangements: children under 15 counted over children under 18 (both parents 60.2% vs report 72.2).", "extent": "KE2014, PE2012 families \u00b7 report: FR308 Table 2.3; FR284 Cuadro 1.9", "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=HC_SMKH_H_DLY&surveyIds=KE2014DHS&breakdown=background&f=html"}, {"sev": "HIGH", "title": "\u201cKnowledge of a method\u201d above 100%: components summed instead of combined", "what": "Philippines 2008: 110.3%, which equals the sum (110.2) of the five component methods in the report. Rwanda 2008: 119.1%, while no method in the report exceeds 99.5. Burkina Faso 2021 knowledge of injections: 159.1%. The same construction presumably inflates cells that stay below 100, which can't be detected.", "extent": "13 cells \u00b7 5 surveys (above 100) \u00b7 report: PH2008 FR224 Table 5.1; RW2008 FR215 Table 5.1", "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_KMTM_W_INJ&surveyIds=BF2021DHS&breakdown=national&f=html"}, {"sev": "HIGH", "title": "Single-survey construction errors", "what": "Dominican Republic 1996: 'ORT or increased fluids' equals 'ORT' in every cell (13.8; the report implies 58.3). India 1993: women with no antenatal care (48.3%) are counted again as 'provider missing', so the distribution totals about 148%. Ethiopia 2000: the majority 'No education' group is dropped, so 'No education or primary' equals 'Primary'.", "extent": "DR1996, IA1993, ET2000 \u00b7 report: FR82 Cuadro 8.15; FR118 pp176\u2013177", "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CH_DIAT_C_ORI&surveyIds=DR1996DHS&breakdown=background&f=html"}, {"sev": "MEDIUM", "title": "Denominators taken from the wrong base", "what": "Cooking-place indicators carry population counts as denominators: Nigeria 2024 gives 181,397 where the report has 40,047 households. Girls' FGM indicators share one denominator that isn't the number of girls (Senegal 2017: 1,956 vs 14,008). The percentages are right, but anyone pooling or re-weighting with the published Ns gets wrong results.", "extent": "151 pairs in 22 surveys (HC_CKPL); 33 of 35 surveys (FG_PFCG) \u00b7 report: NG2024 FR395 Table 2.2; SN2017 FR345 Table 17.5", "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=HC_CKPL_H_HSE&surveyIds=NG2024DHS&breakdown=background&f=html"}, {"sev": "MEDIUM", "title": "Violence indicators: misaligned unweighted denominators", "what": "In DV_FMVL, the 15\u201319 age row's unweighted N equals the 20\u201329 row's (DR Congo 2023: 3,708 vs the correct 1,868; the 15\u201317 + 18\u201319 rows give the right figure).", "extent": "648 cells \u00b7 132 surveys", "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=DV_FMVL_W_PAS&surveyIds=CD2023DHS&breakdown=background&f=html"}, {"sev": "MEDIUM", "title": "Contraceptive use: 'any method' recalculated, 'not using' left unchanged", "what": "Among married women, 'any method' + 'not using' sums to under 100 by up to 0.9 points. Jordan 2007 urban: the API has 57.8 + 41.9 = 99.7, the report 58.1 + 41.9. Honduras 2011 El Para\u00edso: the API has 77.0 + 22.7, the report 77.3 + 22.7. 'Any method' was recalculated and the complement was not.", "extent": "43 cells \u00b7 7 surveys \u00b7 report: JO2007 FR209 Table 5.4; HN2011 FR274 Cuadro 7.3", "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_ANY,FP_CUSM_W_NCU&surveyIds=JO2007DHS&breakdown=background&f=html"}, {"sev": "MEDIUM", "title": "Impossible derived statistics published instead of suppressed", "what": "Postneonatal mortality 'relative error' is negative in 17 cells (down to \u221299.5), each where the rate is 0. DR Congo 2023 mean men's interview duration is \u22128 minutes.", "extent": "\u224818 cells", "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=SV_INTV_M_MNI&surveyIds=CD2023DHS&breakdown=national&f=html"}];const P=[{"check": "A2", "cls": "final_error", "flags": "210", "n": "40", "prec": "1.00"}, {"check": "B1", "cls": "final_error", "flags": "7355", "n": "40", "prec": "0.15"}, {"check": "B1w", "cls": "final_error", "flags": "8405", "n": "40", "prec": "0.03"}, {"check": "B2", "cls": "final_error", "flags": "247", "n": "40", "prec": "0.68"}, {"check": "B3", "cls": "final_error", "flags": "1950", "n": "40", "prec": "0.60"}, {"check": "C1", "cls": "final_error", "flags": "1178", "n": "40", "prec": "0.07"}, {"check": "C2", "cls": "final_error", "flags": "40", "n": "40", "prec": "1.00"}, {"check": "C3", "cls": "final_error", "flags": "43", "n": "40", "prec": "1.00"}, {"check": "D1", "cls": "anomaly", "flags": "503", "n": "10", "prec": "0.00"}, {"check": "D2", "cls": "anomaly", "flags": "20", "n": "10", "prec": "0.00"}, {"check": "X1", "cls": "anomaly", "flags": "9714", "n": "15", "prec": "0.00"}, {"check": "X1", "cls": "final_error", "flags": "1669", "n": "15", "prec": "1.00"}, {"check": "X2", "cls": "anomaly", "flags": "8", "n": "8", "prec": "0.62"}, {"check": "X2", "cls": "final_error", "flags": "23", "n": "15", "prec": "0.67"}];
+const SEV={HIGH:"var(--critical)",MEDIUM:"var(--serious)"};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+document.getElementById("cards").innerHTML=C.map(c=>`<div class="card"><h3><span class="sev"><i style="background:${SEV[c.sev]}"></i>${c.sev}</span>${esc(c.title)}</h3><p>${c.what}</p><p class="meta">${esc(c.extent)} · <a href="${c.url}">example record</a>${c.fix?` · fix: ${esc(c.fix)}`:""}</p></div>`).join("");
+document.getElementById("prec").innerHTML=P.map(p=>`<tr><td>${p.check}</td><td>${p.cls}</td><td class="num">${p.flags}</td><td class="num">${p.n}</td><td class="num">${p.prec}</td></tr>`).join("");
+</script>
+</body></html>

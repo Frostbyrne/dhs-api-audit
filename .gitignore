@@ -4,3 +4,5 @@ data/*.parquet
 __pycache__/
 *.pyc
 data/parts/
+verify/reports/
+verify/cache/

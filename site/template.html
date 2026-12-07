@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DHS API Integrity Audit — errors in the DHS Program STATcompiler API</title>
+<meta name="description" content="A reproducible integrity audit of all 9.5 million records in the WHO Global Health Observatory API, and of WHO data republished by the World Bank, UN SDG database and Our World in Data. 12 confirmed root causes, with machine-readable corrections.">
+<style>
+.viz-root{color-scheme:light;--surface-1:#fcfcfb;--surface-2:#f3f2ef;--border:#e2e1dc;--text-primary:#0b0b0b;--text-secondary:#52514e;--text-muted:#77766f;--good:#0ca30c;--warning:#fab219;--serious:#ec835a;--critical:#d03b3b;--link:#1c5cab}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#1a1a19;--surface-2:#242422;--border:#383835;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#9a998f;--link:#86b6ef}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#1a1a19;--surface-2:#242422;--border:#383835;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#9a998f;--link:#86b6ef}
+*{box-sizing:border-box}body{margin:0}
+.viz-root{background:var(--surface-1);color:var(--text-primary);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+main{max-width:1000px;margin:0 auto;padding:32px 20px 80px}
+a{color:var(--link)}h1{font-size:2rem;line-height:1.2;margin:.2em 0 .4em}
+h2{font-size:1.35rem;margin:2.2em 0 .6em;padding-top:.6em;border-top:1px solid var(--border)}
+h3{font-size:1.05rem;margin:0 0 .3em}
+.lede{font-size:1.12rem;color:var(--text-secondary)}
+.kicker{color:var(--text-muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:24px 0}
+.tile{background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.tile .n{font-size:1.9rem;font-weight:650;line-height:1.1}.tile .l{color:var(--text-secondary);font-size:.9rem}
+.card{border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:12px 0;background:var(--surface-2)}
+.card p{margin:.35em 0}.meta{color:var(--text-muted);font-size:.85rem}
+.sev{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:600;margin-right:6px}
+.sev i{width:10px;height:10px;border-radius:50%;display:inline-block}
+table{border-collapse:collapse;width:100%;font-size:.88rem;margin:.6em 0}
+th,td{padding:6px 8px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th{color:var(--text-secondary);font-weight:600}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+code{font-size:.85em;background:var(--surface-2);padding:1px 4px;border-radius:4px}
+pre{background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:12px;overflow:auto;font-size:.82rem}
+.small{font-size:.85rem}.muted{color:var(--text-muted)}
+</style>
+</head>
+<body><div class="viz-root"><main>
+<div class="kicker">Open data audit · DHS Program STATcompiler API · December 2026</div>
+<h1>We checked all 21 million values in the DHS Program's indicator API</h1>
+<p class="lede">The <a href="https://dhsprogram.com">Demographic and Health Surveys</a> are the backbone of health statistics for low- and middle-income countries. STATcompiler and its public API serve the survey results that feed SDG, child-nutrition (JME), immunization and fertility estimates. We ran a <b>pre-registered</b> set of consistency checks over <b>20,995,078 published values</b> (4,487 indicators × 377 surveys × background characteristics). We then <b>hand-verified a random sample against the surveys' own final reports</b>, with 30 report tables compared. We found <b>11 confirmed root causes</b>. Examples: subgroup rows built from part of the sample, response rates of 100% computed on the wrong base, indicator IDs that carry two different indicators, and percentages above 100%.</p>
+<div class="tiles">
+<div class="tile"><div class="n">20,995,078</div><div class="l">published values checked (377 surveys)</div></div>
+<div class="tile"><div class="n">11</div><div class="l">confirmed root causes, verified against DHS final reports</div></div>
+<div class="tile"><div class="n">49</div><div class="l">surveys whose urban/rural rows cover only part of the sample</div></div>
+<div class="tile"><div class="n">1,669</div><div class="l">survey × indicator pairs where one ID carries two different indicators</div></div>
+</div>
+<h2>Confirmed problems</h2>
+<p class="small muted">Each card is one root cause. Every sampled cell was re-fetched live on 2026-12-07 and was unchanged. "Report" cites the DHS final report table that shows the correct value. Severity: <b>HIGH</b> = wrong published values; <b>MEDIUM</b> = wrong denominators or metadata (the values may be right, but pooling or re-weighting goes wrong).</p>
+<div id="cards"></div>
+<h2>How we did it</h2>
+<ol>
+<li><b>Snapshot</b> of every indicator × survey via the DHS API (<code>breakdown=national</code> + <code>background</code>). The row count matched the API's RecordCount for every request.</li>
+<li><b>Pre-registered checks</b> (<a href="https://github.com/Frostbyrne/dhs-api-audit/blob/main/CHECKS.md">CHECKS.md</a>, written before fetching): interval and domain checks; subgroup denominators sum to the total; the total lies within its subgroups; weighted-mean identity; percent distributions sum to 100; nesting and complements; jumps between surveys.</li>
+<li><b>Live re-check</b> of sampled cells (370/370 unchanged).</li>
+<li><b>Independent verification</b> of a seeded random sample (393 flags), including <b>30 comparisons with the surveys' final report tables</b>. Precision per check is below. Several checks turned out to be dominated by documented DHS conventions; we name those families so nobody mistakes them for errors.</li>
+</ol>
+<table><thead><tr><th>Check</th><th>Class</th><th class="num">Flags</th><th class="num">Sampled</th><th class="num">Precision</th></tr></thead><tbody id="prec"></tbody></table>
+<h3>Not errors (documented DHS conventions our checks caught)</h3>
+<ul class="small">
+<li>HIV-testing coverage subgroups span the full male age range while the Total is 15–49 (≈4,700 flags).</li>
+<li>Age-restricted totals (women 25–49 or 20–49) shown alongside 15–19 and 20–24 rows (≈1,970).</li>
+<li>Count-type indicators whose DenominatorWeighted field is not a denominator (5,240).</li>
+<li>Ever-married samples with all-women factors, and characteristics that exist only for interviewed respondents.</li>
+<li>Unpublished "Missing" categories in percent distributions; PK2006 wealth index available only for a subsample.</li>
+<li>Identical duplicate cells (e.g. Nairobi as both province and county). These are benign but double-count if summed.</li>
+</ul>
+<h2>Limitations</h2>
+<ul>
+<li>We audit the API that STATcompiler is built on. The final reports remain the authoritative tables; several of these errors are API construction problems, not survey problems.</li>
+<li>Root-cause extents are counted with rules derived from the hand checks; about 540 flags fit no rule and are left unresolved.</li>
+<li>"Not previously reported" means our searches found nothing. The DHS user forum blocks automated reading, so a manual search is still advisable.</li>
+</ul>
+<h2>Reproduce</h2>
+<pre>git clone https://github.com/Frostbyrne/dhs-api-audit && cd dhs-api-audit
+python3 -m venv .venv && .venv/bin/pip install pandas pyarrow requests
+.venv/bin/python fetch/fetch_dhs.py          # snapshot (or download the release asset)
+.venv/bin/python checks/run_checks.py         # checks</pre>
+<p class="small muted">Code MIT; outputs CC-BY-4.0. DHS data © ICF / The DHS Program. Independent audit, not affiliated with ICF, USAID or the DHS Program. Rebuttals are welcome as issues.</p>
+</main></div>
+<script>
+const C=/*__CARDS__*/[];const P=/*__PREC__*/[];
+const SEV={HIGH:"var(--critical)",MEDIUM:"var(--serious)","DATA LOSS":"var(--warning)"};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+document.getElementById("cards").innerHTML=C.map(c=>`<div class="card"><h3><span class="sev"><i style="background:${SEV[c.sev]}"></i>${c.sev}</span>${esc(c.title)}</h3><p>${c.what}</p><p class="meta">${esc(c.extent)} · <a href="${c.url}">example record</a>${c.fix?` · fix: ${esc(c.fix)}`:""}</p></div>`).join("");
+document.getElementById("prec").innerHTML=P.map(p=>`<tr><td>${p.check}</td><td>${p.cls}</td><td class="num">${p.flags}</td><td class="num">${p.n}</td><td class="num">${p.prec}</td></tr>`).join("");
+</script>
+</body></html>
