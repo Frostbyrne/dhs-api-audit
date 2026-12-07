@@ -1,0 +1,44 @@
+subset_id,superset_id,rationale
+CN_NUTS_C_HA3,CN_NUTS_C_HA2,severely stunted (< -3 SD) is a subset of stunted (< -2 SD)
+CN_NUTS_C_WH3,CN_NUTS_C_WH2,severely wasted (< -3 SD) is a subset of wasted (< -2 SD)
+CN_NUTS_C_WA3,CN_NUTS_C_WA2,severely underweight (< -3 SD) is a subset of underweight (< -2 SD)
+FP_CUSA_W_MOD,FP_CUSA_W_ANY,modern method users are a subset of any-method users (all women)
+FP_CUSM_W_MOD,FP_CUSM_W_ANY,modern method users are a subset of any-method users (married women)
+FP_CUSU_W_MOD,FP_CUSU_W_ANY,modern method users are a subset of any-method users (sexually active unmarried)
+FP_CUSY_W_MOD,FP_CUSY_W_ANY,modern method users are a subset of any-method users (young women)
+FP_CUSA_W_TRA,FP_CUSA_W_ANY,traditional method users are a subset of any-method users (all women)
+FP_CUSM_W_TRA,FP_CUSM_W_ANY,traditional method users are a subset of any-method users (married women)
+FP_CUSU_W_TRA,FP_CUSU_W_ANY,traditional method users are a subset of any-method users (sexually active unmarried)
+FP_CUSA_W_TRA,FP_CUSA_W_TFK,traditional is a subset of traditional-or-folk (all women)
+FP_CUSM_W_TRA,FP_CUSM_W_TFK,traditional is a subset of traditional-or-folk (married women)
+FP_CUSA_W_FLK,FP_CUSA_W_TFK,folk is a subset of traditional-or-folk (all women)
+FP_CUSM_W_FLK,FP_CUSM_W_TFK,folk is a subset of traditional-or-folk (married women)
+RH_DELA_C_DOC,RH_DELA_C_SKP,delivery assisted by a doctor is always a skilled-provider delivery
+RH_ANCP_W_DOC,RH_ANCP_W_SKP,ANC from a doctor is always ANC from a skilled provider
+CH_VACC_C_DP3,CH_VACC_C_DP2,dose 3 received implies dose 2 counted (DHS dose counts are cumulative)
+CH_VACC_C_DP2,CH_VACC_C_DP1,dose 2 implies dose 1
+CH_VACC_C_PT3,CH_VACC_C_PT2,dose 3 implies dose 2
+CH_VACC_C_PT2,CH_VACC_C_PT1,dose 2 implies dose 1
+CH_VACC_C_OP3,CH_VACC_C_OP2,dose 3 implies dose 2 (polio 0 excluded)
+CH_VACC_C_OP2,CH_VACC_C_OP1,dose 2 implies dose 1
+CH_VACC_C_BAS,CH_VACC_C_BCG,all basic vaccinations includes BCG
+CH_VACC_C_BAS,CH_VACC_C_MSL,all basic vaccinations includes measles
+CN_ANMC_C_SEV,CN_ANMC_C_ANY,severe anemia is a subset of any anemia (children)
+CN_ANMC_C_MOD,CN_ANMC_C_ANY,moderate anemia is a subset of any anemia (children)
+CN_ANMC_C_MLD,CN_ANMC_C_ANY,mild anemia is a subset of any anemia (children)
+AN_ANEM_W_SEV,AN_ANEM_W_ANY,severe anemia is a subset of any anemia (women)
+AN_ANEM_W_MOD,AN_ANEM_W_ANY,moderate anemia is a subset of any anemia (women)
+AN_ANEM_W_MLD,AN_ANEM_W_ANY,mild anemia is a subset of any anemia (women)
+ML_NETC_C_ITN,ML_NETC_C_ANY,children under an ITN are a subset of children under any net
+ML_NETU_P_ITN,ML_NETU_P_ANY,persons under an ITN are a subset of persons under any net
+ML_NETC_C_ITN,ML_NETC_C_ITI,ITN is a subset of ITN-or-IRS (children)
+ML_NETU_P_ITN,ML_NETU_P_ITI,ITN is a subset of ITN-or-IRS (population)
+CH_DIAT_C_ORZ,CH_DIAT_C_ORS,ORS-and-zinc is a subset of ORS
+CH_DIAT_C_ORZ,CH_DIAT_C_ZNC,ORS-and-zinc is a subset of zinc
+CH_DIAT_C_OZC,CH_DIAT_C_ORZ,ORS+zinc+continued feeding is a subset of ORS+zinc
+CH_DIAT_C_ORS,CH_DIAT_C_ORT,ORS is a subset of ORS-or-RHF
+CH_DIAT_C_RHF,CH_DIAT_C_ORT,RHF is a subset of ORS-or-RHF
+CH_DIAT_C_ORT,CH_DIAT_C_ORI,ORT is a subset of ORT-or-increased-fluids
+CH_DIAT_C_INC,CH_DIAT_C_ORI,increased fluids is a subset of ORT-or-increased-fluids
+CH_DIAT_C_ORS,CH_DIAT_C_OSI,ORS is a subset of ORS-or-increased-fluids
+CH_DIAT_C_INC,CH_DIAT_C_OSI,increased fluids is a subset of ORS-or-increased-fluids

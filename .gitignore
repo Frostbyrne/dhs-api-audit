@@ -3,3 +3,4 @@ data/*.parquet
 .venv/
 __pycache__/
 *.pyc
+data/parts/

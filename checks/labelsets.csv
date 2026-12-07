@@ -1,0 +1,522 @@
+CharacteristicCategory,labelset,n_groups,n_surveys,share_of_category
+ANC for last birth in the last 3 years,ANC provided by other than the public sector|ANC provided by the public sector|No ANC/No birth in last 3 years,364,58,0.8387
+ANC for last birth in the last 3 years,ANC provided by the public sector|No ANC/No birth in last 3 years,42,8,0.0968
+ANC for last birth in the last 3 years,ANC provided by other than the public sector|No ANC/No birth in last 3 years,28,4,0.0645
+Accessing health care,Distance to health facility is a problem|Distance to health facility is not a problem,236,22,1.0
+Age,15-17|15-19|18-19|20-22|20-24|23-24,10816,292,0.4778
+Age,0-1|0-4|10-14|15-17|2-4|5-9,2327,156,0.1028
+Age,0-1|0-4|10-14|2-4|5-9,1644,112,0.0726
+Age,0-4|15-34|35-49|5-14|50+,1200,155,0.053
+Age,18-19|20-22|20-24|23-24,933,268,0.0412
+Age,30-34|35-39|40-41|42-43|44-45|46-47|48-49,888,296,0.0392
+Age,0-1|2-4,782,160,0.0345
+Age,15-17|18-19,731,130,0.0323
+Age (10-year groups),15-19|20-29|30-39|40-49,123020,377,0.7335
+Age (10-year groups),15-19|20-29|30-39|40-49|50-59,30676,174,0.1829
+Age (10-year groups),20-29|30-39|40-49|50-59,3478,149,0.0207
+Age (10-year groups),15-19|20-29|30-39|40-49|50-59|60+,3348,33,0.02
+Age (10-year groups),20-29|30-39|40-49,2706,178,0.0161
+Age (10-year groups),15-19|20-29|30-39,1699,176,0.0101
+Age (10-year groups),20-29|30-39|40-49|50-59|60+,703,23,0.0042
+Age (10-year groups),15-19|20-29,666,87,0.004
+Age (5-year groups),15-19|20-24|25-29|30-34|35-39|40-44|45-49,146247,375,0.6596
+Age (5-year groups),15-19|20-24|25-29|30-34|35-39|40-44|45-49|50-54|55-59,24908,135,0.1123
+Age (5-year groups),15-19|20-24,12628,256,0.057
+Age (5-year groups),15-19|20-24|25-29,8750,282,0.0395
+Age (5-year groups),15-19|20-24|25-29|30-34|35-39|40-44|45-49|50-54,6868,100,0.031
+Age (5-year groups),20-24|25-29|30-34|35-39|40-44|45-49,4363,340,0.0197
+Age (5-year groups),15-19|20-24|25-29|30-34|35-39|40-44|45-49|50-54|55-59|60-64,3486,30,0.0157
+Age (5-year groups),15-19|20-24|25-29|30-34|35-39|40-44,2984,257,0.0135
+Age (grouped),15-24|25-34|35-49,127265,377,0.7508
+Age (grouped),15-24|25-34|35-49|50+,38307,193,0.226
+Age (grouped),15-24,2419,280,0.0143
+Age (grouped),15-24|25-34,1126,155,0.0066
+Age (grouped),25-34|35-49|50+,136,19,0.0008
+Age (grouped),25-34|35-49,109,35,0.0006
+Age (grouped),25-34,53,26,0.0003
+Age (grouped),35-49,45,6,0.0003
+Age at birth,20-24|25-29|30-34|35-39|40-44|45-49|<20,2428,292,0.658
+Age at birth,20-24|25-29|30-34|35-39|40-44|<20,1139,128,0.3087
+Age at birth,20-24|25-29|30-34|35-39|<20,118,13,0.032
+Age at birth,20-24|25-29|30-34|<20,5,1,0.0014
+Age at first sexual intercourse,16-17|18-19|20+|< 16|Misssing,1298,80,0.7631
+Age at first sexual intercourse,16-17|18-19|20+|< 16,344,49,0.2022
+Age at first sexual intercourse,Misssing,21,1,0.0123
+Age at first sexual intercourse,16-17|18-19|20+,12,3,0.0071
+Age at first sexual intercourse,18-19|20+,11,1,0.0065
+Age at first sexual intercourse,16-17|18-19|20+|Misssing,5,1,0.0029
+Age at first sexual intercourse,16-17|20+|< 16,5,1,0.0029
+Age at first sexual intercourse,18-19,5,1,0.0029
+Age at pregnancy outcome,20-24|25-34|35-44|45-49|<20,151,25,0.8629
+Age at pregnancy outcome,20-24|25-34|35-44|<20,24,4,0.1371
+Age difference between partners,"Man older by 10-14 years|Man older by 15+ years|Man older by 5-9 years|Same age, or man older by 0-4 years|Woman older",438,72,0.869
+Age difference between partners,"Man older by 10-14 years|Man older by 15+ years|Man older by 5-9 years|Same age, or man older by 0-4 years",54,9,0.1071
+Age difference between partners,"Man older by 10-14 years|Man older by 5-9 years|Same age, or man older by 0-4 years|Woman older",12,2,0.0238
+Age in months,0-1|12-17|18-23|2-3|4-5|6-8|9-11,12724,317,0.4075
+Age in months,12-23|24-35|36-47|48-59|<12,3981,166,0.1275
+Age in months,12-17|18-23|24-35|36-47|48-59|6-8|9-11,3625,211,0.1161
+Age in months,12-17|18-23|24-35|36-47|48-59|6-8|9-11|<6,3445,215,0.1103
+Age in months,12-17|18-23|6-8|9-11,2786,194,0.0892
+Age in months,12-17|18-23,1321,110,0.0423
+Age in months,0-23|12-17|12-23|18-23|24-35|24-59|36-47|48-59|6-11|6-8|9-11|<6,691,33,0.0221
+Age in months,12-17|18-23|9-11,465,29,0.0149
+Age in months (other groupings),6-23,11127,293,0.682
+Age in months (other groupings),0-3|12-15|12-23|20-23|6-9,3605,284,0.221
+Age in months (other groupings),6-11,584,31,0.0358
+Age in months (other groupings),0-3|12-15|12-23|16-19|20-23|6-11|6-9,447,33,0.0274
+Age in months (other groupings),6-23|6-23,291,260,0.0178
+Age in months (other groupings),0-5,250,25,0.0153
+Age in months (other groupings),0-3|12-23|20-23|6-9,11,1,0.0007
+Age of child,0-4|10-14|5-9,664,35,0.8502
+Age of child,10-14|5-9,75,35,0.096
+Age of child,10-14,42,33,0.0538
+Age of father,20-34|35-49,648,99,0.5243
+Age of father,20-34|35-49|<20,588,114,0.4757
+All nets,All nets,1198,65,1.0
+Antenatal care visits,1-3|4+|None,16864,299,0.9643
+Antenatal care visits,1-3|4+,409,13,0.0234
+Antenatal care visits,4+,152,5,0.0087
+Antenatal care visits,None,63,1,0.0036
+Assistance at delivery,Health professional|No one|Other|Traditional birth attendant,1617,294,0.6797
+Assistance at delivery,Health professional|Other|Traditional birth attendant,397,79,0.1669
+Assistance at delivery,Health professional,139,24,0.0584
+Assistance at delivery,Health professional|No one|Other,80,17,0.0336
+Assistance at delivery,Health professional|Traditional birth attendant,66,11,0.0277
+Assistance at delivery,Health professional|Other,52,12,0.0219
+Assistance at delivery,Health professional|No one|Traditional birth attendant,22,4,0.0092
+Assistance at delivery,Health professional|No one,6,3,0.0025
+Attended school,No|Yes,198,11,0.8182
+Attended school,Missing|No|Yes,44,8,0.1818
+Birth interval,24-47 months|48+ months|First birth|Less than 24 months,4360,282,1.0
+Birth order,1|2-3|4-5|6+,81803,353,0.7888
+Birth order,1|2|3|4,7590,304,0.0732
+Birth order,1|2|3|4+,3690,297,0.0356
+Birth order,2-3|4-6|7+,3553,333,0.0343
+Birth order,1|1|2-3|2-3|4-5|4-5|6+|6+,2733,169,0.0264
+Birth order,1|2-3|4-5,2324,40,0.0224
+Birth order,1|2-3,1077,21,0.0104
+Birth order,1|2|3,560,23,0.0054
+Breastfeeding counseling during ANC,Counseled|Did not receive ANC|Not counseled/don't know,216,24,0.96
+Breastfeeding counseling during ANC,Did not receive ANC,9,1,0.04
+Breastfeeding counseling during PNC,Counseled|Not counseled/don't know,261,29,1.0
+Breastfeeding observation during PNC,Not observed/don't know|Observed,261,29,1.0
+Breastfeeding status,Breastfeeding|Not breastfeeding,1958,165,1.0
+Child's age,12-23 months|24-35 months|6-11 months|Under 6 months,15115,358,0.3832
+Child's age,12-23 months|24-35 months|36-47 months|48-59 months|6-11 months|Under 6 months,14179,332,0.3595
+Child's age,12-23 months|6-11 months|Under 6 months,3304,185,0.0838
+Child's age,12-23 months|24-35 months|36-47 months|48-59 months,2414,234,0.0612
+Child's age,12-23 months|24-35 months,2048,296,0.0519
+Child's age,12-23 months|24-35 months|6-11 months,752,44,0.0191
+Child's age,12-23 months|24-35 months|36-47 months|48-59 months|6-11 months,444,30,0.0113
+Child's age,12-23 months,251,16,0.0064
+Children ever born,1|2-3|4-5|6+|None,829,139,0.994
+Children ever born,1|2-3|4-5|None,5,1,0.006
+Circumcision status,Circumcised but not infibulated|Infibulated|Not circumcised,121,30,0.6335
+Circumcision status,Circumcised but not infibulated|Infibulated,45,10,0.2356
+Circumcision status,Circumcised but not infibulated,18,4,0.0942
+Circumcision status,Not circumcised,6,1,0.0314
+Circumcision status,Circumcised but not infibulated|Not circumcised,1,1,0.0052
+Concurrent sexuall partners in past 12 months,"Both no|Man yes, woman no",165,27,0.6735
+Concurrent sexuall partners in past 12 months,"Both no|Man yes, woman no|Woman yes, man no",34,14,0.1388
+Concurrent sexuall partners in past 12 months,"Both no|Both yes|Man yes, woman no|Woman yes, man no",25,19,0.102
+Concurrent sexuall partners in past 12 months,Both no,19,9,0.0776
+Concurrent sexuall partners in past 12 months,"Both no|Both yes|Man yes, woman no",2,2,0.0082
+Condom use at last sexual intercourse in past 12 months,Did not use condom|No sexual intercourse in last 12 months|Used condom,2904,81,0.9257
+Condom use at last sexual intercourse in past 12 months,Did not use condom|Used condom,91,17,0.029
+Condom use at last sexual intercourse in past 12 months,Did not use condom|No sexual intercourse in last 12 months,78,11,0.0249
+Condom use at last sexual intercourse in past 12 months,Used condom,25,5,0.008
+Condom use at last sexual intercourse in past 12 months,No sexual intercourse in last 12 months,18,4,0.0057
+Condom use at last sexual intercourse in past 12 months,Did not use condom,16,3,0.0051
+Condom use at last sexual intercourse in past 12 months,No sexual intercourse in last 12 months|Used condom,5,1,0.0016
+Contraceptive method,Condom|Female sterilization|IUD|Implants|Injectables|Pill,1182,71,0.0956
+Contraceptive method,Condom|Female sterilization|IUD|Injectables|Pill,954,58,0.0771
+Contraceptive method,Female sterilization|IUD|Implants|Injectables|Pill,585,171,0.0473
+Contraceptive method,Condom|Female sterilization|IUD|Implants|Injectables|Male sterilization|Pill,512,43,0.0414
+Contraceptive method,Condom|IUD|Implants|Injectables|Lactational amenorrhea|Other traditional methods|Periodic abstinence|Pill|Withdrawal,471,39,0.0381
+Contraceptive method,Condom|Female sterilization|Injectables|Pill,377,21,0.0305
+Contraceptive method,Condom|Female sterilization|IUD|Injectables|Male sterilization|Pill,244,17,0.0197
+Contraceptive method,Female sterilization|IUD|Injectables|Pill,241,49,0.0195
+Cooking fuel,"Charcoal|Firewood, straw",328,45,0.1184
+Cooking fuel,"Charcoal|Electricity or gas|Firewood, straw",273,57,0.0986
+Cooking fuel,"Electricity or gas|Firewood, straw",160,33,0.0578
+Cooking fuel,Electricity or gas,158,24,0.057
+Cooking fuel,"Firewood, straw",154,29,0.0556
+Cooking fuel,"Dung|Electricity or gas|Firewood, straw",151,30,0.0545
+Cooking fuel,"Charcoal|Coal, lignite|Electricity or gas",117,24,0.0422
+Cooking fuel,"Charcoal|Coal, lignite|Electricity or gas|Firewood, straw",101,28,0.0365
+Cooking fuels and technologies,Solid fuel,110,16,0.3198
+Cooking fuels and technologies,Clean fuel and technology|Solid fuel,103,17,0.2994
+Cooking fuels and technologies,Clean fuel and technology|No food cooked in household|Solid fuel,36,10,0.1047
+Cooking fuels and technologies,Clean fuel and technology|Kerosene/paraffin|Solid fuel,21,5,0.061
+Cooking fuels and technologies,Clean fuel and technology,16,2,0.0465
+Cooking fuels and technologies,Clean fuel and technology|Kerosene/paraffin|No food cooked in household|Solid fuel,15,5,0.0436
+Cooking fuels and technologies,Clean fuel and technology|No food cooked in household|Other fuel|Solid fuel,9,5,0.0262
+Cooking fuels and technologies,Clean fuel and technology|No food cooked in household,8,1,0.0233
+Currently pregnant,Not pregnant|Pregnant,2602,203,0.9901
+Currently pregnant,Not pregnant,26,5,0.0099
+Duration of current union,1-4 years|10-14 years|15-19 years|20-24 years|25+ years|5-9 years|<1 year,177,24,1.0
+Education,Higher|No education|Primary|Secondary,285389,377,0.7401
+Education,No education|Primary|Secondary,62575,369,0.1623
+Education,Higher|Primary|Secondary,14509,193,0.0376
+Education,Higher|Secondary,8104,62,0.021
+Education,Primary|Secondary,5873,224,0.0152
+Education,Higher|Higher|No education|No education|Primary|Primary|Secondary|Secondary,2701,178,0.007
+Education,No education|Primary,2589,328,0.0067
+Education,Secondary,1360,113,0.0035
+Education (2 groups),No education or primary|Secondary or higher,351769,377,0.9577
+Education (2 groups),Secondary or higher,8319,124,0.0226
+Education (2 groups),No education or primary,3999,354,0.0109
+Education (2 groups),No education or primary|No education or primary|Secondary or higher|Secondary or higher,3171,211,0.0086
+Education (2 groups),Secondary or higher|Secondary or higher,44,10,0.0001
+Education (2 groups),No education or primary|Secondary or higher|Secondary or higher,10,1,0.0
+Education (2 groups),No education or primary|No education or primary,3,2,0.0
+Education of head of household,Higher|No education|Primary|Secondary,114,13,0.9344
+Education of head of household,Higher|Primary|Secondary,8,1,0.0656
+Employment,Employed for cash|Employed for kind|Unemployed,13602,202,0.8541
+Employment,Employed|Unemployed,1622,80,0.1019
+Employment,Unemployed,295,10,0.0185
+Employment,Employed for cash|Employed for kind,153,34,0.0096
+Employment,Employed for kind|Unemployed,116,8,0.0073
+Employment,Employed for cash|Unemployed,96,9,0.006
+Employment,Employed,30,4,0.0019
+Employment,Employed for cash,11,2,0.0007
+Employment in last 12 months,Employed for cash|Employed not for cash|Not employed,70,18,0.8537
+Employment in last 12 months,Not employed,12,3,0.1463
+Ever experienced physical or sexual violence,Ever,865,129,1.0
+Ever experienced physical violence,Ever|In the past 12 months,842,125,0.9645
+Ever experienced physical violence,Ever,31,6,0.0355
+Ever experienced sexual violence,Ever|In the past 12 months,831,124,0.9663
+Ever experienced sexual violence,Ever,29,6,0.0337
+Experienced violence in last 12 months,Often|Often/Sometimes|Sometimes,2613,132,0.6875
+Experienced violence in last 12 months,Often/Sometimes,638,129,0.1679
+Experienced violence in last 12 months,Often,550,22,0.1447
+Family planning use,Currently using|Not currently using,319,23,1.0
+Father's education,More than secondary|No education|Primary|Secondary,1110,117,0.8981
+Father's education,More than secondary|Primary|Secondary,82,13,0.0663
+Father's education,More than secondary|Secondary,22,3,0.0178
+Father's education,No education|Primary|Secondary,12,2,0.0097
+Father's education,Primary|Secondary,6,1,0.0049
+Father's education,More than secondary|No education|Secondary,4,1,0.0032
+Five year periods,10-14|5-9,8604,334,0.808
+Five year periods,10-14|15-19|5-9,1659,333,0.1558
+Five year periods,5-9,386,341,0.0362
+Frequency of drinking in last 1 month,1-5 days|11-24 days|6-10 days|Every day/almost every day,307,20,0.8481
+Frequency of drinking in last 1 month,1-5 days,38,4,0.105
+Frequency of drinking in last 1 month,1-5 days|6-10 days|Every day/almost every day,9,2,0.0249
+Frequency of drinking in last 1 month,1-5 days|6-10 days,8,1,0.0221
+HIV status,HIV negative|HIV positive,1558,81,0.9786
+HIV status,HIV negative,34,4,0.0214
+Household members age,10-14|15-19|20-24|25-29|30-34|35-39|40-44|45-49|50-54|55-59|6-9|60-64|65+,11734,302,1.0
+Household usual members,1|2|3|4|5|6+,3752,283,0.9874
+Household usual members,0|1|2|3|4|5|6+,48,37,0.0126
+Husband's/partner's alcohol consumption,Does not drink|Drinks but never gets drunk|Gets drunk sometimes|Gets drunk very often,1510,120,0.7914
+Husband's/partner's alcohol consumption,Does not drink|Gets drunk sometimes|Gets drunk very often,215,17,0.1127
+Husband's/partner's alcohol consumption,Does not drink,139,14,0.0729
+Husband's/partner's alcohol consumption,Does not drink|Gets drunk sometimes,33,3,0.0173
+Husband's/partner's alcohol consumption,Does not drink|Gets drunk very often,11,1,0.0058
+Husband/partner's Education,Higher|No education|Primary|Secondary,2276,150,0.9487
+Husband/partner's Education,Higher|Primary|Secondary,56,5,0.0233
+Husband/partner's Education,Higher|Secondary,32,3,0.0133
+Husband/partner's Education,No education|Primary|Secondary,29,4,0.0121
+Husband/partner's Education,Primary|Secondary,6,1,0.0025
+Initial source of method,Other|Private medical sector|Public sector,650,135,0.5188
+Initial source of method,Private medical sector|Public sector,400,76,0.3192
+Initial source of method,Other,177,172,0.1413
+Initial source of method,NGO sector|Other|Private medical sector|Public sector,11,6,0.0088
+Initial source of method,Public sector,10,2,0.008
+Initial source of method,Other|Public sector,5,1,0.004
+Knows condom source,Does not know source|Knows source,6076,154,0.6975
+Knows condom source,Does not know source,2126,130,0.2441
+Knows condom source,Knows source,509,111,0.0584
+Live births and stillbirths,Live births and stillbirths,3326,24,0.8912
+Live births and stillbirths,Live births and stillbirths|Live births and stillbirths,406,24,0.1088
+Male circumcision,Circumcised|Not circumcised,1016,112,0.9088
+Male circumcision,Circumcised,92,14,0.0823
+Male circumcision,Not circumcised,10,2,0.0089
+Marital status,"Married or living together|Never married|Widowed, divorced, separated",50845,279,0.4945
+Marital status,"Married or living together|Never married|Never married, ever had sex|Never married, never had sex|Widowed, divorced, separated",15854,232,0.1542
+Marital status,Ever married|Never married,7333,256,0.0713
+Marital status,"Married or living together|Widowed, divorced, separated",5326,189,0.0518
+Marital status,Married or living together|Never married,3762,155,0.0366
+Marital status,"Divorced/Separated|Living together|Married|Married or living together|Never married|Never married|Widowed|Widowed, divorced, separated",3062,260,0.0298
+Marital status,"Divorced/Separated|Living together|Married|Married or living together|Widowed|Widowed, divorced, separated",2353,96,0.0229
+Marital status,Divorced or separated|Married or living together|Never married|Widowed,2091,107,0.0203
+Maternity status,Breastfeeding (not pregnant)|Neither|Pregnant,1926,190,1.0
+Means of transport to nearest health facility,Motorized|Not motorized,102,17,0.6711
+Means of transport to nearest health facility,Motorized|Not motorized|Other,50,20,0.3289
+Men's age (10-year groups),20-29|30-39|40-49|50-59,347,57,0.6885
+Men's age (10-year groups),15-19|20-29|30-39|40-49|50-59,129,63,0.256
+Men's age (10-year groups),20-29|30-39|40-49,18,3,0.0357
+Men's age (10-year groups),15-19|20-29|30-39|40-49,10,4,0.0198
+Months since birth,10-11|12-13|14-15|16-17|18-19|2-3|20-21|22-23|24-25|26-27|28-29|30-31|32-33|34-35|4-5|6-7|8-9|< 2,1594,324,0.9925
+Months since birth,10-11|12-13|14-15|16-17|18-19|2-3|20-21|22-23|24-25|26-27|28-29|30-31|32-33|34-35|4-5|6-7|8-9,4,1,0.0025
+Months since birth,10-11|12-13|14-15|16-17|18-19|2-3|22-23|24-25|26-27|28-29|30-31|32-33|4-5|6-7|8-9,4,1,0.0025
+Months since birth,10-11|34-35|8-9,4,1,0.0025
+Mother's age at birth,20-34|35-49|< 20,76036,369,0.8334
+Mother's age at birth,20-29|30-39|40-49|<20,6475,305,0.071
+Mother's age at birth,20-29|30-39|<20,3744,230,0.041
+Mother's age at birth,20-34|20-34|35-49|35-49|< 20|< 20,2810,169,0.0308
+Mother's age at birth,20-24|25-29|30-34|<20,1909,165,0.0209
+Mother's age at birth,20-34|< 20,133,4,0.0015
+Mother's age at birth,20-24|25-29|30-34,42,8,0.0005
+Mother's age at birth,20-29|30-39,26,6,0.0003
+Mother's interview status,Interviewed|Not interviewed and not in household|Not interviewed but in household,5261,229,0.7296
+Mother's interview status,Interviewed,1292,99,0.1792
+Mother's interview status,Interviewed|Not interviewed and not in household,582,39,0.0807
+Mother's interview status,Interviewed|Not interviewed but in household,76,5,0.0105
+Mother's nutritional status,Normal (BMI 18.5-24.9)|Overweight/ obese (BMI >= 25.0)|Thin (BMI < 18.5),3879,238,0.9916
+Mother's nutritional status,Normal (BMI 18.5-24.9)|Overweight/ obese (BMI >= 25.0),33,3,0.0084
+Mother's smoking status,Does not smoke|Smokes cigarettes/tobacco,5934,176,0.6574
+Mother's smoking status,Does not smoke,3093,156,0.3426
+Multiple partners in past 12 months,"Both no|Man yes, woman no",181,30,0.6307
+Multiple partners in past 12 months,"Both no|Both yes|Man yes, woman no|Woman yes, man no",75,39,0.2613
+Multiple partners in past 12 months,"Both no|Man yes, woman no|Woman yes, man no",31,6,0.108
+Multiple sexual partners and partner concurrency in past 12 months,0|1|2+|2+: Had concurrent partners|2+: None of the partners were concurrent,973,36,0.555
+Multiple sexual partners and partner concurrency in past 12 months,0|1,396,20,0.2259
+Multiple sexual partners and partner concurrency in past 12 months,0|1|2+|2+: None of the partners were concurrent,264,28,0.1506
+Multiple sexual partners and partner concurrency in past 12 months,1,30,5,0.0171
+Multiple sexual partners and partner concurrency in past 12 months,0|1|2+|2+: Had concurrent partners,25,4,0.0143
+Multiple sexual partners and partner concurrency in past 12 months,1|2+|2+: Had concurrent partners|2+: None of the partners were concurrent,15,3,0.0086
+Multiple sexual partners and partner concurrency in past 12 months,0,14,6,0.008
+Multiple sexual partners and partner concurrency in past 12 months,0|1|2+,11,2,0.0063
+Non-ITN,Non-ITN,1187,65,1.0
+Number of children ever fathered,1|2-3|4-5|6+,1150,118,0.9411
+Number of children ever fathered,1|2-3|4-5,42,8,0.0344
+Number of children ever fathered,1|2-3,30,7,0.0245
+Number of decisions woman has final say,0|1-2|3,20643,200,0.9116
+Number of decisions woman has final say,1-2|3,1367,195,0.0604
+Number of decisions woman has final say,0|1-2,288,17,0.0127
+Number of decisions woman has final say,0,255,10,0.0113
+Number of decisions woman has final say,3,75,5,0.0033
+Number of decisions woman has final say,1-2,16,4,0.0007
+Number of lifetime partners,1|10+|2|3-4|5-9,1293,71,0.8672
+Number of lifetime partners,1|2|3-4|5-9,84,14,0.0563
+Number of lifetime partners,1|2|3-4,78,13,0.0523
+Number of lifetime partners,10+|2|3-4|5-9,20,4,0.0134
+Number of lifetime partners,1|10+|2|3-4,6,2,0.004
+Number of lifetime partners,1,5,1,0.0034
+Number of lifetime partners,1|10+|3-4|5-9,5,1,0.0034
+Number of living children (4+),1|2|3|4+|None,2488,324,1.0
+Number of living children (6+),Living children: 0|Living children: 1|Living children: 2|Living children: 3|Living children: 4|Living children: 5|Living children: 6+,15357,325,0.9744
+Number of living children (6+),Living children: 0|Living children: 1|Living children: 2|Living children: 3|Living children: 4|Living children: 5,156,8,0.0099
+Number of living children (6+),Living children: 0|Living children: 1|Living children: 2|Living children: 3|Living children: 4,133,6,0.0084
+Number of living children (6+),Living children: 0|Living children: 1|Living children: 2|Living children: 3,55,2,0.0035
+Number of living children (6+),Living children: 1|Living children: 2|Living children: 3|Living children: 4|Living children: 5|Living children: 6+,36,2,0.0023
+Number of living children (6+),Living children: 0|Living children: 1|Living children: 2|Living children: 3|Living children: 4|Living children: 6+,24,1,0.0015
+Number of living children (grouped),0|1-2|3-4|5+,42360,336,0.8545
+Number of living children (grouped),0|1-2|3-4,4350,324,0.0878
+Number of living children (grouped),0|1-2,2476,316,0.0499
+Number of living children (grouped),0,232,22,0.0047
+Number of living children (grouped),1-2|3-4|5+,77,13,0.0016
+Number of living children (grouped),1-2,48,4,0.001
+Number of living children (grouped),0|1-2|5+,15,2,0.0003
+Number of living children (grouped),1-2|3-4,13,2,0.0003
+Number of marital control behaviors displayed by husband/partner,0|1-2|3-4|5-6,1838,124,0.9941
+Number of marital control behaviors displayed by husband/partner,0|1-2|3-4,11,1,0.0059
+Number of reasons for which wife-beating is justified,0|1-2|3-4|5,21267,191,0.7556
+Number of reasons for which wife-beating is justified,0|1-2|3-4,3757,115,0.1335
+Number of reasons for which wife-beating is justified,0|1-2,1559,67,0.0554
+Number of reasons for which wife-beating is justified,0,913,49,0.0324
+Number of reasons for which wife-beating is justified,1-2|3-4|5,547,186,0.0194
+Number of reasons for which wife-beating is justified,1-2|3-4,50,15,0.0018
+Number of reasons for which wife-beating is justified,0|1-2|5,25,2,0.0009
+Number of reasons for which wife-beating is justified,0|3-4,13,1,0.0005
+Paid for sexual intercourse in past 12 months,No paid sexual intercourse in last 12 months|Yes|Yes: Did not use condom|Yes: Used condom,216,56,0.5496
+Paid for sexual intercourse in past 12 months,No paid sexual intercourse in last 12 months|Yes|Yes: Used condom,64,14,0.1628
+Paid for sexual intercourse in past 12 months,No paid sexual intercourse in last 12 months,44,9,0.112
+Paid for sexual intercourse in past 12 months,No paid sexual intercourse in last 12 months|Yes|Yes: Did not use condom,38,8,0.0967
+Paid for sexual intercourse in past 12 months,No paid sexual intercourse in last 12 months|Yes,31,6,0.0789
+Partnership status,Ever-married/ever had intimate partner|Never married/never had intimate partner,385,20,0.562
+Partnership status,Ever-married/ever had intimate partner,300,21,0.438
+Place of delivery,At home|Health facility,16679,302,0.8999
+Place of delivery,At home|Health facility|Other,1052,276,0.0568
+Place of delivery,Health facility,494,14,0.0267
+Place of delivery,Elsewhere|Health facility|Private medical sector (non-NGO)|Public sector,157,15,0.0085
+Place of delivery,Elsewhere|Health facility|Private medical sector (NGO)|Private medical sector (non-NGO)|Public sector,59,6,0.0032
+Place of delivery,Elsewhere|Private medical sector (NGO)|Private medical sector (non-NGO)|Public sector,35,18,0.0019
+Place of delivery,Elsewhere|Health facility|Public sector,31,3,0.0017
+Place of delivery,Health facility|Other,15,3,0.0008
+Pregnancy order,Fifth or higher|First|Fourth|Second|Third,175,25,1.0
+Pregnancy outcome type,Live births|Live births and stillbirths|Stillbirths,289,21,0.5886
+Pregnancy outcome type,Abortions|Current pregnancies|Live births|Miscarriages|Stillbirths,126,25,0.2566
+Pregnancy outcome type,Live births|Live births and stillbirths,51,4,0.1039
+Pregnancy outcome type,Current pregnancies|Live births|Miscarriages|Stillbirths,15,3,0.0305
+Pregnancy outcome type,Abortions|Current pregnancies|Live births|Miscarriages,10,2,0.0204
+Previous birth interval,2 years|3 years|4+ years|<2 years,8103,326,0.9804
+Previous birth interval,2 years|4+ years|<2 years,89,5,0.0108
+Previous birth interval,4+ years,25,1,0.003
+Previous birth interval,4+ years|<2 years,20,1,0.0024
+Previous birth interval,2 years|<2 years,17,3,0.0021
+Previous birth interval,<2 years,10,1,0.0012
+Previous birth interval,2 years|3 years|<2 years,1,1,0.0001
+Previous pregnancy interval in months,15-26|27-38|39+|<15|First pregnancy,1981,221,0.996
+Previous pregnancy interval in months,15-26|39+|<15|First pregnancy,4,4,0.002
+Previous pregnancy interval in months,15-26|39+|First pregnancy,2,2,0.001
+Previous pregnancy interval in months,39+|<15|First pregnancy,2,2,0.001
+Prior HIV testing,Ever tested|Ever tested: did not receive results|Ever tested: received results|Never tested,1412,81,0.9045
+Prior HIV testing,Ever tested|Ever tested: received results|Never tested,144,21,0.0922
+Prior HIV testing,Ever tested|Ever tested: received results,5,1,0.0032
+Residence,Rural|Urban,573410,377,0.9877
+Residence,Rural|Rural|Urban|Urban,3641,215,0.0063
+Residence,Rural,2152,312,0.0037
+Residence,Urban,1354,190,0.0023
+Residence,Rural|Rural,7,5,0.0
+Respondent circumcised,Circumcised|Not circumcised,1214,75,0.9967
+Respondent circumcised,Circumcised,4,1,0.0033
+Respondent's age,30+|<30,4781,324,0.9907
+Respondent's age,30+,45,3,0.0093
+Santiation facility type,Composting toilet|Flush to pit latrine|Flush to septic tank|Latrines and other improved facliites|Pit latrine with slab|Ventilated improved pit latrine,230,18,0.6949
+Santiation facility type,Flush to pit latrine|Flush to septic tank|Latrines and other improved facliites|Pit latrine with slab|Ventilated improved pit latrine,39,3,0.1178
+Santiation facility type,Composting toilet|Flush to pit latrine|Flush to septic tank|Pit latrine with slab|Ventilated improved pit latrine,21,21,0.0634
+Santiation facility type,Flush to septic tank|Latrines and other improved facliites|Pit latrine with slab,13,1,0.0393
+Santiation facility type,Flush to septic tank|Latrines and other improved facliites|Pit latrine with slab|Ventilated improved pit latrine,13,1,0.0393
+Santiation facility type,Flush to pit latrine|Latrines and other improved facliites|Pit latrine with slab|Ventilated improved pit latrine,12,1,0.0363
+Santiation facility type,Flush to pit latrine|Pit latrine with slab|Ventilated improved pit latrine,1,1,0.003
+Santiation facility type,Flush to septic tank|Pit latrine with slab,1,1,0.003
+Self-reported health status,Bad|Good|Moderate|Very bad|Very good,129,23,1.0
+Sex,Female|Male,91883,377,0.9939
+Sex,Female|Female|Male|Male,417,209,0.0045
+Sex,Male,111,27,0.0012
+Sex,Female,31,16,0.0003
+Sex,Male|Male,1,1,0.0
+Sexually transmited infection in past 12 months,"Had STI or STI symptoms|No STI, no symptoms",1663,81,0.9777
+Sexually transmited infection in past 12 months,"No STI, no symptoms",38,5,0.0223
+Size at birth,Average or larger|Small|Very small,3918,246,0.4652
+Size at birth,Average or larger|Small or very small,3835,261,0.4553
+Size at birth,Average or larger,430,35,0.0511
+Size at birth,Average or larger|Small,240,17,0.0285
+Smoking status,Does not smoke|Smokes cigarettes/tobacco,827,125,0.9572
+Smoking status,Does not smoke,31,6,0.0359
+Smoking status,Smokes cigarettes/tobacco,6,1,0.0069
+Source of drinking water,Improved|Not improved|Surface,2572,276,0.8881
+Source of drinking water,Improved|Not improved,233,40,0.0805
+Source of drinking water,Improved,38,10,0.0131
+Source of drinking water,Improved|Surface,27,8,0.0093
+Source of drinking water,Not improved,26,4,0.009
+Source of vaccination information,Mother's report|Vaccinated by 12 months of age|Vaccination card,9234,318,0.879
+Source of vaccination information,Mother's report|Vaccination card,631,291,0.0601
+Source of vaccination information,Vaccination card,592,39,0.0564
+Source of vaccination information,Vaccinated by 12 months of age|Vaccination card,48,1,0.0046
+Spousal age difference,Wife is 1-4 years younger|Wife is 10+ years younger|Wife is 5-9 years younger|Wife is same age|Wife older,1791,130,0.9451
+Spousal age difference,Wife is 1-4 years younger|Wife is 10+ years younger|Wife is 5-9 years younger|Wife older,55,4,0.029
+Spousal age difference,Wife is 1-4 years younger|Wife is 10+ years younger|Wife is 5-9 years younger,27,3,0.0142
+Spousal age difference,Wife is 1-4 years younger|Wife is 10+ years younger|Wife is 5-9 years younger|Wife is same age,22,1,0.0116
+Spousal education difference,Both equally educated|Husband better educated|Neither educated|Wife better educated,1748,127,0.9288
+Spousal education difference,Both equally educated|Husband better educated|Wife better educated,134,10,0.0712
+Stillbirths,Stillbirths,2895,24,0.8963
+Stillbirths,Stillbirths|Stillbirths,335,24,0.1037
+Survival of prior birth,Dead|Living,6200,343,0.9681
+Survival of prior birth,Living,204,18,0.0319
+Teenager's age,15|15-17|16|17|18|19,1925,369,0.9923
+Teenager's age,15-17|16|17|18|19,5,1,0.0026
+Teenager's age,15-17|17|18|19,5,1,0.0026
+Teenager's age,15|15-17|17|18|19,5,1,0.0026
+Time away from home in past 12 months,Away for less than 1 month|Away for more than 1 month|Not away,1192,59,0.9621
+Time away from home in past 12 months,Away for more than 1 month|Not away,47,3,0.0379
+Time to obtain drinking water (round trip),30 minutes or less|More than 30 minutes|Water on premises,69,23,1.0
+Times slept away from home in past 12 months,1-2|3-4|5+|None,1177,59,0.9817
+Times slept away from home in past 12 months,1-2|5+|None,10,1,0.0083
+Times slept away from home in past 12 months,1-2|3-4|None,5,1,0.0042
+Times slept away from home in past 12 months,5+|None,5,1,0.0042
+Times slept away from home in past 12 months,None,2,2,0.0017
+Timing of move to current place of residence,0-4 years|10 years or more|5-9 years,393,24,1.0
+Toilet facility,Improved|Open defecation|Unimproved,6227,276,0.8971
+Toilet facility,Improved|Unimproved,409,26,0.0589
+Toilet facility,Improved|Open defecation,118,6,0.017
+Toilet facility,Improved,96,10,0.0138
+Toilet facility,Unimproved,91,7,0.0131
+Total,Total,49279,252,1.0
+Total 15-49,Total 15-49,4376,158,1.0
+Total 18-29,Total 18-29,705,102,1.0
+Total 20-49,Total 20-49,8016,343,1.0
+Total 20-54[59/64],Total 20-54[59/64],2419,220,1.0
+Total 25-54[59/64],Total 25-54[59/64],3235,220,1.0
+Total for children < 15,Total for children < 15,3971,268,1.0
+Type of delivery,Caesarean section|Vaginal birth,294,33,1.0
+Type of diarrhea,Bloody|Non-bloody,9319,172,0.9091
+Type of diarrhea,Non-bloody,665,15,0.0649
+Type of diarrhea,Bloody|Bloody|Non-bloody|Non-bloody,178,90,0.0174
+Type of diarrhea,Bloody,71,1,0.0069
+Type of diarrhea,Non-bloody|Non-bloody,16,9,0.0016
+Type of diarrhea,Bloody|Bloody,2,1,0.0002
+Type of employment (agricultural/non-agricultural),Agricultural work|Non-agricultural work,3381,252,0.9823
+Type of employment (agricultural/non-agricultural),Non-agricultural work,61,6,0.0177
+Type of migration,Rural to rural|Rural to urban|Urban to rural|Urban to urban,368,24,0.9364
+Type of migration,Urban to rural|Urban to urban,17,2,0.0433
+Type of migration,Rural to urban|Urban to rural|Urban to urban,8,1,0.0204
+Type of perpetrator,Any husband/intimate partner|Any non-intimate partner,158,20,0.9518
+Type of perpetrator,Any husband/intimate partner,8,1,0.0482
+Type of union,Non-polygynous union|Not currently in union|Polygynous union,3459,149,0.7484
+Type of union,Non-polygynous union|Not currently in union,639,63,0.1383
+Type of union,Non-polygynous union|Polygynous union,463,69,0.1002
+Type of union,Non-polygynous union,25,7,0.0054
+Type of union,Not currently in union,20,10,0.0043
+Type of union,Not currently in union|Polygynous union,10,4,0.0022
+Type of union,Polygynous union,6,1,0.0013
+Type of violence experienced,Physical only|Sexual only,814,122,0.3451
+Type of violence experienced,Physical only,769,71,0.326
+Type of violence experienced,Physical and sexual|Physical only|Sexual only,725,126,0.3073
+Type of violence experienced,Physical and sexual|Physical only,51,10,0.0216
+Users of rhythm method,Non-users of rhythm method|Users of rhythm method,2682,287,0.8418
+Users of rhythm method,Non-users of rhythm method,374,40,0.1174
+Users of rhythm method,Non-users of rhythm method|Users of Standard Days Method (SDM)|Users of rhythm method,130,22,0.0408
+Using IUD,No|Yes,552,137,0.6619
+Using IUD,No,282,56,0.3381
+Vaccination card,Card not seen/no longer has|Card seen|Never had,4450,273,0.7674
+Vaccination card,Card not seen/no longer has|Card seen,819,57,0.1412
+Vaccination card,Card not seen/no longer has|Card seen|Missing|Never had,384,171,0.0662
+Vaccination card,Card seen,110,6,0.019
+Vaccination card,Card not seen/no longer has|Never had,16,2,0.0028
+Vaccination card,Card not seen/no longer has,13,2,0.0022
+Vaccination card,Card not seen/no longer has|Card seen|Missing,4,3,0.0007
+Vaccination card,Card seen|Never had,2,1,0.0003
+Vaginal birth or C-section,Caesarean section (live births)|Vaginal birth (live births),1666,98,0.5115
+Vaginal birth or C-section,Caesarean section (live births)|Don't know if caesarean or vaginal (live births)|Vaginal birth (live births),1161,106,0.3565
+Vaginal birth or C-section,Caesarean section (live births and stillbirths)|Caesarean section (live births)|Vaginal birth (live births and stillbirths)|Vaginal birth (live births)|Vaginal birth (stillbirths),248,18,0.0761
+Vaginal birth or C-section,Caesarean section (live births and stillbirths)|Caesarean section (live births)|Vaginal birth (live births and stillbirths)|Vaginal birth (live births),94,7,0.0289
+Vaginal birth or C-section,Caesarean section (live births and stillbirths)|Caesarean section (live births)|Caesarean section (stillbirths)|Vaginal birth (live births and stillbirths)|Vaginal birth (live births)|Vaginal birth (stillbirths),63,21,0.0193
+Vaginal birth or C-section,Caesarean section (live births and stillbirths)|Caesarean section (live births)|Don't know if caesarean or vaginal (live births and stillbirths)|Don't know if caesarean or vaginal (live births)|Vaginal birth (live births and stillbirths)|Vaginal birth (live births)|Vaginal birth (stillbirths),16,1,0.0049
+Vaginal birth or C-section,Caesarean section (live births and stillbirths)|Caesarean section (live births)|Caesarean section (stillbirths)|Don't know if caesarean or vaginal (live births and stillbirths)|Don't know if caesarean or vaginal (live births)|Vaginal birth (live births and stillbirths)|Vaginal birth (live births)|Vaginal birth (stillbirths),5,3,0.0015
+Vaginal birth or C-section,Caesarean section (live births and stillbirths)|Caesarean section (live births)|Caesarean section (stillbirths)|Don't know if caesarean or vaginal (live births and stillbirths)|Don't know if caesarean or vaginal (live births)|Don't know if caesarean or vaginal (stillbirths)|Vaginal birth (live births and stillbirths)|Vaginal birth (live births)|Vaginal birth (stillbirths),4,2,0.0012
+Wasting status,Moderate acute malnutrition|Not wasted|Severe acute malnutrition,79,22,0.9634
+Wasting status,Moderate acute malnutrition|Not wasted,3,1,0.0366
+Wealth quintile,Fourth|Highest|Lowest|Middle|Second,509562,340,0.9759
+Wealth quintile,Fourth|Fourth|Highest|Highest|Lowest|Lowest|Middle|Middle|Second|Second,3623,212,0.0069
+Wealth quintile,Fourth|Lowest|Middle|Second,1717,279,0.0033
+Wealth quintile,Fourth|Highest|Middle|Second,1180,164,0.0023
+Wealth quintile,Fourth|Highest,954,136,0.0018
+Wealth quintile,Highest,937,110,0.0018
+Wealth quintile,Lowest|Middle|Second,757,177,0.0014
+Wealth quintile,Fourth|Highest|Middle,719,129,0.0014
+Woman afraid of husband/partner,Most of the time afraid|Never afraid|Sometimes afraid,2228,81,0.962
+Woman afraid of husband/partner,Most of the time afraid|Sometimes afraid,88,4,0.038
+Woman's earning relative to husband's earnings,Less than husband|More than husband|Same as husband|Woman did not work|Woman worked but has no cash earnings,953,126,0.5228
+Woman's earning relative to husband's earnings,Husband has no cash earnings or did not work|Less than husband|More than husband|Same as husband,836,127,0.4586
+Woman's earning relative to husband's earnings,Woman did not work|Woman worked but has no cash earnings,15,2,0.0082
+Woman's earning relative to husband's earnings,Woman worked but has no cash earnings,15,2,0.0082
+Woman's earning relative to husband's earnings,Less than husband|More than husband|Same as husband|Woman did not work,3,3,0.0016
+Woman's earning relative to husband's earnings,Less than husband|More than husband|Same as husband|Woman worked but has no cash earnings,1,1,0.0005
+Woman's experience of spousal physical violence,Ever|In the past 12 months|Never,555,119,0.9771
+Woman's experience of spousal physical violence,Ever|Never,13,4,0.0229
+Woman's father beat her mother,No|Yes,1871,127,1.0
+Women's age (10-year groups),15-19|20-29|30-39|40-49,485,71,0.9623
+Women's age (10-year groups),20-29|30-39|40-49,12,2,0.0238
+Women's age (10-year groups),15-19|20-29|30-39|40-49|50-59[54],7,1,0.0139
+Years since first marriage (5 year),0-4|10-14|15-19|20-24|25+|5-9|Married more than once,3585,290,0.9206
+Years since first marriage (5 year),0-4|10-14|15-19|20-24|5-9|Married more than once,167,24,0.0429
+Years since first marriage (5 year),0-4|10-14|15-19|20-24|25+|5-9,101,14,0.0259
+Years since first marriage (5 year),0-4|10-14|15-19|5-9|Married more than once,27,4,0.0069
+Years since first marriage (5 year),0-4|10-14|15-19|20-24|5-9,7,1,0.0018
+Years since first marriage (5 year),Married more than once,7,1,0.0018
+Years since first marriage (grouped),0-1|10+|2-4|5-9,409,103,0.5696
+Years since first marriage (grouped),10+,103,103,0.1435
+Years since first marriage (grouped),10+|2-4|5-9,103,103,0.1435
+Years since first marriage (grouped),10+|5-9,103,103,0.1435
+Years since operation,10+|2-3|4-5|6-7|8-9|< 2,1210,283,0.612
+Years since operation,2-3|4-5|6-7|8-9|< 2,118,118,0.0597
+Years since operation,10+|2-3|4-5|6-7|< 2,104,20,0.0526
+Years since operation,10+,84,11,0.0425
+Years since operation,10+|2-3|4-5|< 2,81,12,0.041
+Years since operation,< 2,73,10,0.0369
+Years since operation,10+|2-3|< 2,56,7,0.0283
+Years since operation,2-3|< 2,34,10,0.0172

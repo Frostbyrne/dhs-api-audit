@@ -1,0 +1,12 @@
+partition_id,category,labels,optional_labels,shortfall_caveat,source_note
+residence,Residence,Urban|Rural,Missing,,"98.8% of Residence label sets (survey x indicator) are exactly {Urban; Rural} (checks/labelsets.csv, full snapshot)"
+sex,Sex,Male|Female,Missing,,99.4% exactly {Male; Female}
+wealth5,Wealth quintile,Lowest|Second|Middle|Fourth|Highest,,,97.6% publish all 5 quintiles; quintiles have no missing category by construction
+edu4,Education,No education|Primary|Secondary|Higher,Missing|Don't know/missing|Don't know,missing,74% publish the 4 levels; 3-level sets (16%) are NOT used (Higher may be suppressed or folded)
+edu2,Education (2 groups),No education or primary|Secondary or higher,Missing,missing,95.8% of groups
+marital3,Marital status,"Married or living together|Never married|Widowed, divorced, separated",Missing,,49.5% of groups; the 5-label variant with nested never-married sub-rows (15%) and {Ever married; Never married} (7%) are NOT used
+maternity3,Maternity status,Pregnant|Breastfeeding (not pregnant)|Neither,,interview_subpop,100% of groups; from the individual interview
+ceb5,Children ever born,None|1|2-3|4-5|6+,,interview_subpop,99.4% of groups; from the individual interview
+age5_1549,Age (5-year groups),15-19|20-24|25-29|30-34|35-39|40-44|45-49,,age_range,66% of groups; sets extending past 49 are NOT used (Total may be 15-49 or the full age range)
+age10_1549,Age (10-year groups),15-19|20-29|30-39|40-49,,age_range,73% of groups; same restriction
+agegrp_1549,Age (grouped),15-24|25-34|35-49,,age_range,75% of groups; same restriction

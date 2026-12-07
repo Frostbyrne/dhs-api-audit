@@ -1,0 +1,5 @@
+a_id,b_id,rationale
+FP_CUSA_W_ANY,FP_CUSA_W_NCU,"any method" + "not currently using any method" = 100 (all women)
+FP_CUSM_W_ANY,FP_CUSM_W_NCU,"any method" + "not currently using any method" = 100 (married women)
+FP_CUSU_W_ANY,FP_CUSU_W_NCU,"any method" + "not currently using any method" = 100 (sexually active unmarried women)
+FP_CUSY_W_ANY,FP_CUSY_W_NCU,"any method" + "not currently using any method" = 100 (young women)

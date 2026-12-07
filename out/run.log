@@ -1,0 +1,31 @@
+loaded 20,995,078 rows in 27s
+A done
+B done
+C done
+D done
+   check         class   class_final posthoc_check  n_flags  recheck: confirmed  recheck: not run  n_survey_indicator  n_tested
+20    A1                                       NaN        0                 NaN               NaN                 NaN    119862
+21   A1x                                       NaN        0                 NaN               NaN                 NaN          
+0     A2         ERROR       ANOMALY         False    39832                 0.0           39832.0              1445.0  20657371
+1     A2         ERROR         ERROR         False      210                30.0             180.0                71.0  20657371
+22    A3                                       NaN        0                 NaN               NaN                 NaN  18992772
+23    A4                                       NaN        0                 NaN               NaN                 NaN  13748798
+2     B1         ERROR       ANOMALY         False    12741                 0.0           12741.0              8296.0   1766805
+3     B1         ERROR         ERROR         False     7355                30.0            7325.0              3180.0   1766805
+4    B1w         ERROR       ANOMALY          True     9695                 0.0            9695.0              5327.0          
+5    B1w         ERROR         ERROR          True     8405                30.0            8375.0              5113.0          
+6     B2         ERROR       ANOMALY         False      280                 0.0             280.0               273.0   1327089
+7     B2         ERROR         ERROR         False      247                30.0             217.0               241.0   1327089
+8     B3  LIKELY ERROR       ANOMALY         False     4995                 0.0            4995.0              3775.0   1286519
+9     B3  LIKELY ERROR  LIKELY ERROR         False     1950                30.0            1920.0              1446.0   1286519
+10    C1         ERROR       ANOMALY         False    11268                 0.0           11268.0              1362.0    402554
+11    C1         ERROR         ERROR         False     1178                30.0            1148.0               250.0    402554
+12    C2         ERROR         ERROR         False       40                27.0              13.0                 1.0    472591
+13    C3         ERROR         ERROR         False       43                30.0              13.0                 9.0     67965
+14    D1       ANOMALY       ANOMALY         False      503                 0.0             503.0               503.0    396809
+15    D2       ANOMALY       ANOMALY         False       20                 0.0              20.0                20.0    349483
+16    X1       ANOMALY       ANOMALY          True     9714                 0.0            9714.0              9714.0  20995078
+17    X1         ERROR         ERROR          True     1669                28.0            1641.0              1669.0  20995078
+18    X2       ANOMALY       ANOMALY          True        8                 0.0               8.0                 8.0      4622
+19    X2         ERROR         ERROR          True       23                 0.0              23.0                23.0      4622
+done in 435s

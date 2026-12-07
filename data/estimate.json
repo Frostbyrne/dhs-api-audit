@@ -1,0 +1,595 @@
+{
+ "sample_n": 80,
+ "seed": 1,
+ "n_indicators": 4655,
+ "mean_rows_per_indicator": 5393.469879518072,
+ "est_total_rows": 25106602.289156627,
+ "bytes_per_row_parquet_zstd": 12.84829534545654,
+ "est_total_mb": 322.5770413319996,
+ "n_core_indicators": 2287,
+ "est_core_rows": 14864607.512195123,
+ "est_core_mb": 190.9848675109749,
+ "sample": [
+  {
+   "IndicatorId": "DV_INJR_W_ANY",
+   "national": 141,
+   "background": 720,
+   "IndicatorType": "I",
+   "Level1": "Domestic Violence"
+  },
+  {
+   "IndicatorId": "CH_VACS_C_DP4",
+   "national": 1,
+   "background": 3,
+   "IndicatorType": "I",
+   "Level1": "Child Health"
+  },
+  {
+   "IndicatorId": "FP_EVUU_M_IMP",
+   "national": 26,
+   "background": 76,
+   "IndicatorType": "I",
+   "Level1": "Family Planning"
+  },
+  {
+   "IndicatorId": "CO_INUS_W_NUM",
+   "national": 70,
+   "background": 3367,
+   "IndicatorType": "D",
+   "Level1": "Communication"
+  },
+  {
+   "IndicatorId": "RH_SICS_W_PMS",
+   "national": 0,
+   "background": 59,
+   "IndicatorType": "I",
+   "Level1": "Reproductive Health"
+  },
+  {
+   "IndicatorId": "ML_NSRC_N_PHM",
+   "national": 61,
+   "background": 1688,
+   "IndicatorType": "I",
+   "Level1": "Malaria"
+  },
+  {
+   "IndicatorId": "RH_ANCS_W_WGT",
+   "national": 676,
+   "background": 24681,
+   "IndicatorType": "I",
+   "Level1": "Reproductive Health"
+  },
+  {
+   "IndicatorId": "RH_ANCS_W_WGT",
+   "national": 676,
+   "background": 24681,
+   "IndicatorType": "I",
+   "Level1": "Reproductive Health"
+  },
+  {
+   "IndicatorId": "HC_FLRM_H_DNG",
+   "national": 184,
+   "background": 3856,
+   "IndicatorType": "I",
+   "Level1": "Household Characteristics"
+  },
+  {
+   "IndicatorId": "FG_PFCG_C_UN3",
+   "national": 35,
+   "background": 911,
+   "IndicatorType": "U",
+   "Level1": "Female Genital Cutting"
+  },
+  {
+   "IndicatorId": "CN_FDBF_C_SWT",
+   "national": 25,
+   "background": 275,
+   "IndicatorType": "I",
+   "Level1": "Child Nutrition"
+  },
+  {
+   "IndicatorId": "RH_PCCP_C_OHW",
+   "national": 52,
+   "background": 2134,
+   "IndicatorType": "I",
+   "Level1": "Reproductive Health"
+  },
+  {
+   "IndicatorId": "CH_ARSA_C_POT",
+   "national": 157,
+   "background": 0,
+   "IndicatorType": "I",
+   "Level1": "Child Health"
+  },
+  {
+   "IndicatorId": "HC_HTFL_P_UNW",
+   "national": 22,
+   "background": 642,
+   "IndicatorType": "U",
+   "Level1": "Household Characteristics"
+  },
+  {
+   "IndicatorId": "ML_FEVA_C_OTH",
+   "national": 158,
+   "background": 0,
+   "IndicatorType": "I",
+   "Level1": "Malaria"
+  },
+  {
+   "IndicatorId": "AH_ALCO_W_NUM",
+   "national": 21,
+   "background": 853,
+   "IndicatorType": "D",
+   "Level1": "Adult Health"
+  },
+  {
+   "IndicatorId": "ML_NETP_H_MNM",
+   "national": 162,
+   "background": 3618,
+   "IndicatorType": "I",
+   "Level1": "Malaria"
+  },
+  {
+   "IndicatorId": "FP_KMTA_M_FCN",
+   "national": 140,
+   "background": 0,
+   "IndicatorType": "I",
+   "Level1": "Family Planning"
+  },
+  {
+   "IndicatorId": "FP_CUSM_W_WTH",
+   "national": 327,
+   "background": 15694,
+   "IndicatorType": "I",
+   "Level1": "Family Planning"
+  },
+  {
+   "IndicatorId": "CN_IYCB_C_BNN",
+   "national": 326,
+   "background": 0,
+   "IndicatorType": "D",
+   "Level1": "Child Nutrition"
+  },
+  {
+   "IndicatorId": "HA_CATH_W_ATR",
+   "national": 121,
+   "background": 5633,
+   "IndicatorType": "I",
+   "Level1": "HIV/AIDS"
+  },
+  {
+   "IndicatorId": "CH_ARSS_C_NUM",
+   "national": 278,
+   "background": 0,
+   "IndicatorType": "D",
+   "Level1": "Child Health"
+  },
+  {
+   "IndicatorId": "AN_NUTS_M_OBS",
+   "national": 39,
+   "background": 1786,
+   "IndicatorType": "I",
+   "Level1": "Adult Nutrition"
+  },
+  {
+   "IndicatorId": "CH_ARIS_C_NM2",
+   "national": 531,
+   "background": 14658,
+   "IndicatorType": "D",
+   "Level1": "Child Health"
+  },
+  {
+   "IndicatorId": "WS_HNDW_H_NUM",
+   "national": 210,
+   "background": 4941,
+   "IndicatorType": "D",
+   "Level1": "Water and Sanitation"
+  },
+  {
+   "IndicatorId": "WS_HNDW_H_NUM",
+   "national": 210,
+   "background": 4941,
+   "IndicatorType": "D",
+   "Level1": "Water and Sanitation"
+  },
+  {
+   "IndicatorId": "AH_MIGR_M_FAM",
+   "national": 20,
+   "background": 1189,
+   "IndicatorType": "I",
+   "Level1": "Adult Health"
+  },
+  {
+   "IndicatorId": "HC_FLRM_P_CPT",
+   "national": 241,
+   "background": 5007,
+   "IndicatorType": "I",
+   "Level1": "Household Characteristics"
+  },
+  {
+   "IndicatorId": "FI_NCFI_W_EMB",
+   "national": 0,
+   "background": 12,
+   "IndicatorType": "I",
+   "Level1": "Fistula"
+  },
+  {
+   "IndicatorId": "MA_MBAY_W_UNW",
+   "national": 333,
+   "background": 8566,
+   "IndicatorType": "U",
+   "Level1": "Marriage"
+  },
+  {
+   "IndicatorId": "CH_ARSA_C_TRP",
+   "national": 203,
+   "background": 0,
+   "IndicatorType": "I",
+   "Level1": "Child Health"
+  },
+  {
+   "IndicatorId": "WE_IDMH_W_NUM",
+   "national": 56,
+   "background": 2514,
+   "IndicatorType": "D",
+   "Level1": "Women's Empowerment"
+  },
+  {
+   "IndicatorId": "FP_ASTR_W_UNW",
+   "national": 312,
+   "background": 1820,
+   "IndicatorType": "U",
+   "Level1": "Family Planning"
+  },
+  {
+   "IndicatorId": "ML_FEVT_C_ACT",
+   "national": 135,
+   "background": 4710,
+   "IndicatorType": "I",
+   "Level1": "Malaria"
+  },
+  {
+   "IndicatorId": "RH_SICS_W_PUB",
+   "national": 0,
+   "background": 59,
+   "IndicatorType": "I",
+   "Level1": "Reproductive Health"
+  },
+  {
+   "IndicatorId": "WS_SRCE_P_IOP",
+   "national": 308,
+   "background": 6476,
+   "IndicatorType": "I",
+   "Level1": "Water and Sanitation"
+  },
+  {
+   "IndicatorId": "FP_DISR_W_ANY",
+   "national": 176,
+   "background": 1326,
+   "IndicatorType": "I",
+   "Level1": "Family Planning"
+  },
+  {
+   "IndicatorId": "HA_MINJ_M_NM1",
+   "national": 100,
+   "background": 4867,
+   "IndicatorType": "D",
+   "Level1": "HIV/AIDS"
+  },
+  {
+   "IndicatorId": "FP_CUSU_W_NCU",
+   "national": 240,
+   "background": 7204,
+   "IndicatorType": "I",
+   "Level1": "Family Planning"
+  },
+  {
+   "IndicatorId": "FI_PVFT_W_OTH",
+   "national": 16,
+   "background": 0,
+   "IndicatorType": "I",
+   "Level1": "Fistula"
+  },
+  {
+   "IndicatorId": "PR_IDLC_M_ID6",
+   "national": 208,
+   "background": 1438,
+   "IndicatorType": "I",
+   "Level1": "Fertility Preferences"
+  },
+  {
+   "IndicatorId": "FP_NADM_W_TDU",
+   "national": 297,
+   "background": 12164,
+   "IndicatorType": "U",
+   "Level1": "Family Planning"
+  },
+  {
+   "IndicatorId": "AN_MIAM_W_UNW",
+   "national": 147,
+   "background": 6320,
+   "IndicatorType": "U",
+   "Level1": "Adult Nutrition"
+  },
+  {
+   "IndicatorId": "MA_ADIF_W_MIS",
+   "national": 179,
+   "background": 4595,
+   "IndicatorType": "S",
+   "Level1": "Marriage"
+  },
+  {
+   "IndicatorId": "WS_TIME_P_M30",
+   "national": 308,
+   "background": 6476,
+   "IndicatorType": "I",
+   "Level1": "Water and Sanitation"
+  },
+  {
+   "IndicatorId": "CN_IFPS_C_TOT",
+   "national": 0,
+   "background": 100,
+   "IndicatorType": "T",
+   "Level1": "Child Nutrition"
+  },
+  {
+   "IndicatorId": "FE_BINT_C_I24",
+   "national": 333,
+   "background": 15313,
+   "IndicatorType": "I",
+   "Level1": "Fertility"
+  },
+  {
+   "IndicatorId": "FP_NDYM_W_UML",
+   "national": 252,
+   "background": 8308,
+   "IndicatorType": "I",
+   "Level1": "Family Planning"
+  },
+  {
+   "IndicatorId": "CO_MOBB_W_SPT",
+   "national": 57,
+   "background": 2475,
+   "IndicatorType": "I",
+   "Level1": "Communication"
+  },
+  {
+   "IndicatorId": "HA_HIVP_W_NUM",
+   "national": 84,
+   "background": 6389,
+   "IndicatorType": "D",
+   "Level1": "HIV/AIDS"
+  },
+  {
+   "IndicatorId": "SV_HRSM_H_SEL",
+   "national": 223,
+   "background": 3624,
+   "IndicatorType": "D",
+   "Level1": "Survey Characteristics"
+  },
+  {
+   "IndicatorId": "SX_AAFS_W_M40",
+   "national": 266,
+   "background": 7355,
+   "IndicatorType": "I",
+   "Level1": "Sexual Activity"
+  },
+  {
+   "IndicatorId": "FE_CEBA_W_UNW",
+   "national": 371,
+   "background": 2597,
+   "IndicatorType": "U",
+   "Level1": "Fertility"
+  },
+  {
+   "IndicatorId": "FP_RNIU_W_INC",
+   "national": 164,
+   "background": 326,
+   "IndicatorType": "I",
+   "Level1": "Family Planning"
+  },
+  {
+   "IndicatorId": "FP_KMTU_W_INJ",
+   "national": 239,
+   "background": 0,
+   "IndicatorType": "I",
+   "Level1": "Family Planning"
+  },
+  {
+   "IndicatorId": "SV_HRES_H_VAC",
+   "national": 344,
+   "background": 5524,
+   "IndicatorType": "I",
+   "Level1": "Survey Characteristics"
+  },
+  {
+   "IndicatorId": "SV_RESI_W_REF",
+   "national": 347,
+   "background": 5572,
+   "IndicatorType": "I",
+   "Level1": "Survey Characteristics"
+  },
+  {
+   "IndicatorId": "HC_HTTC_P_NON",
+   "national": 20,
+   "background": 578,
+   "IndicatorType": "I",
+   "Level1": "Household Characteristics"
+  },
+  {
+   "IndicatorId": "CH_DIAT_C_NUM",
+   "national": 557,
+   "background": 17889,
+   "IndicatorType": "D",
+   "Level1": "Child Health"
+  },
+  {
+   "IndicatorId": "RH_DELP_C_UNW",
+   "national": 851,
+   "background": 31455,
+   "IndicatorType": "U",
+   "Level1": "Reproductive Health"
+  },
+  {
+   "IndicatorId": "FP_EVUA_M_MOD",
+   "national": 106,
+   "background": 737,
+   "IndicatorType": "I",
+   "Level1": "Family Planning"
+  },
+  {
+   "IndicatorId": "HC_MEMB_H_0MM",
+   "national": 285,
+   "background": 5856,
+   "IndicatorType": "I",
+   "Level1": "Household Characteristics"
+  },
+  {
+   "IndicatorId": "MA_AAFM_M_M30",
+   "national": 212,
+   "background": 5520,
+   "IndicatorType": "I",
+   "Level1": "Marriage"
+  },
+  {
+   "IndicatorId": "EM_ERNM_M_DKM",
+   "national": 73,
+   "background": 1211,
+   "IndicatorType": "S",
+   "Level1": "Employment"
+  },
+  {
+   "IndicatorId": "HC_CKFL_P_BMS",
+   "national": 21,
+   "background": 610,
+   "IndicatorType": "I",
+   "Level1": "Household Characteristics"
+  },
+  {
+   "IndicatorId": "WS_SRCE_H_BAS",
+   "national": 308,
+   "background": 6476,
+   "IndicatorType": "I",
+   "Level1": "Water and Sanitation"
+  },
+  {
+   "IndicatorId": "HC_CKTC_P_LFA",
+   "national": 5,
+   "background": 161,
+   "IndicatorType": "I",
+   "Level1": "Household Characteristics"
+  },
+  {
+   "IndicatorId": "CN_BFSS_C_BTU",
+   "national": 25,
+   "background": 942,
+   "IndicatorType": "U",
+   "Level1": "Child Nutrition"
+  },
+  {
+   "IndicatorId": "ML_FEVT_C_UNW",
+   "national": 164,
+   "background": 5820,
+   "IndicatorType": "U",
+   "Level1": "Malaria"
+  },
+  {
+   "IndicatorId": "SX_LSEX_M_NSX",
+   "national": 203,
+   "background": 11212,
+   "IndicatorType": "I",
+   "Level1": "Sexual Activity"
+  },
+  {
+   "IndicatorId": "CN_LQBF_C_SOD",
+   "national": 25,
+   "background": 275,
+   "IndicatorType": "I",
+   "Level1": "Child Nutrition"
+  },
+  {
+   "IndicatorId": "ED_LITY_W_MIS",
+   "national": 345,
+   "background": 8322,
+   "IndicatorType": "S",
+   "Level1": "Education"
+  },
+  {
+   "IndicatorId": "WE_DMKP_M_ELS",
+   "national": 105,
+   "background": 0,
+   "IndicatorType": "I",
+   "Level1": "Women's Empowerment"
+  },
+  {
+   "IndicatorId": "HC_HTTC_P_MSW",
+   "national": 17,
+   "background": 482,
+   "IndicatorType": "I",
+   "Level1": "Household Characteristics"
+  },
+  {
+   "IndicatorId": "HC_CKPL_P_KIT",
+   "national": 22,
+   "background": 630,
+   "IndicatorType": "I",
+   "Level1": "Household Characteristics"
+  },
+  {
+   "IndicatorId": "RH_PCMN_W_MNB",
+   "national": 24,
+   "background": 1125,
+   "IndicatorType": "I",
+   "Level1": "Reproductive Health"
+  },
+  {
+   "IndicatorId": "CH_ARSS_C_GHS",
+   "national": 273,
+   "background": 0,
+   "IndicatorType": "I",
+   "Level1": "Child Health"
+  },
+  {
+   "IndicatorId": "RH_ANCS_W_BLP",
+   "national": 1090,
+   "background": 39522,
+   "IndicatorType": "I",
+   "Level1": "Reproductive Health"
+  },
+  {
+   "IndicatorId": "RH_ANCS_W_BLP",
+   "national": 1090,
+   "background": 39522,
+   "IndicatorType": "I",
+   "Level1": "Reproductive Health"
+  },
+  {
+   "IndicatorId": "CH_DISO_C_PMB",
+   "national": 71,
+   "background": 0,
+   "IndicatorType": "I",
+   "Level1": "Child Health"
+  },
+  {
+   "IndicatorId": "FP_SRCM_W_DKM",
+   "national": 148,
+   "background": 825,
+   "IndicatorType": "S",
+   "Level1": "Family Planning"
+  },
+  {
+   "IndicatorId": "HC_HTTC_P_OTH",
+   "national": 17,
+   "background": 489,
+   "IndicatorType": "I",
+   "Level1": "Household Characteristics"
+  },
+  {
+   "IndicatorId": "EM_EMPM_M_UNW",
+   "national": 197,
+   "background": 3594,
+   "IndicatorType": "U",
+   "Level1": "Employment"
+  }
+ ]
+}
