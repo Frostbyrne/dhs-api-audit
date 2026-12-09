@@ -19,6 +19,12 @@
 10. **"Any method" recalculated while "not using" was not** (sum under 100, 7 surveys).
 11. **Impossible derived statistics** (negative relative errors, a −8 minute interview).
 
+## Fix tracker
+
+[![Fix tracker: are the reported errors fixed?](https://img.shields.io/badge/fix%20tracker-weekly%20live%20check-1c5cab)](https://frostbyrne.github.io/agency-fix-tracker/)
+
+The errors confirmed here were reported to the publishing agency. The [Agency Accountability Tracker](https://frostbyrne.github.io/agency-fix-tracker/) re-queries the agency's live API every week and tests mechanically whether each reported error is still present: still wrong, partially fixed, fixed, or regressed. It records the date a fix was first seen and keeps an append-only history. Probes are samples of each issue, so a fixed probe does not mean every affected record is fixed. Issue IDs on the tracker are `DHS-RCnn` for this audit's root causes. Source: [Frostbyrne/agency-fix-tracker](https://github.com/Frostbyrne/agency-fix-tracker).
+
 ## Method
 - **Snapshot:** `fetch/`. Row counts equal the API's RecordCount for every request.
 - **Pre-registered checks:** [CHECKS.md](CHECKS.md), implemented in `checks/` with unit tests.
